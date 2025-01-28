@@ -1,5 +1,7 @@
 # OpenAi
 
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FArquisoft%2Fwichat_es1b%2Fwiki%2FOpenAi-Documentaci%25C3%25B3n&labelColor=%232ccce4&countColor=%23555555&labelStyle=lower)
+
 ## Introducción :zap:
 
 Diferentes modelos de IAs usan una API muy similar a la de [OpenAi](https://platform.openai.com/docs/api-reference/introduction), entre ellas esta la IA proporcionada por la empresa [Empathy AI](https://ai-challange-2025.webflow.io/api-documentation).
