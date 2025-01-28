@@ -53,10 +53,10 @@ Tras realizar la petición POST se devolverá algo parecido a esto. En caso de q
 ```
 El array de "choices" contiene las respuestas generadas. En este caso, hay un elemento:
 
-1.**finish_reason**  
+1. **finish_reason**  
 Indica por qué se detuvo la generación ("stop" significa que se completó normalmente).
 
-2.**message**  
+2. **message**  
 Un objeto que contiene la respuesta generada:
   * **content**  
   El texto real de la respuesta.
