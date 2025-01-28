@@ -1,3 +1,4 @@
+[![Hits](https://hits.sh/github.com/Arquisoft/wichat_es1b/wiki/Empathy-AI.svg?label=Visitas)](https://hits.sh/github.com/Arquisoft/wichat_es1b/wiki/Empathy-AI/)
 # 🥇 API de Empathy AI 
 Es un servicio que permitirá a los desarrolladores de los diferentes grupos participantes integrar modelos de lenguaje grande (LLMs) en sus aplicaciones. Utiliza el formato oficial del cliente de OpenAI. Si queremos mas información precisaremos de ir a [OpenAI client documentation.](https://platform.openai.com/docs/api-reference/introduction)
 
