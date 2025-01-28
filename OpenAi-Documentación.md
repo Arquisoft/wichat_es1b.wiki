@@ -1,6 +1,6 @@
 # OpenAi
 
-[![Hits](https://hits.sh/github.com/Arquisoft/wichat_es1b/wiki/OpenAi-Documentaci%C3%B3n.svg?style=for-the-badge&label=Visitors&color=d1d1d1&labelColor=fe7d37)](https://hits.sh/github.com/Arquisoft/wichat_es1b/wiki/OpenAi-Documentaci%C3%B3n/)
+[![Hits](https://hits.sh/github.com/Arquisoft/wichat_es1b/wiki/OpenAi-Documentaci%C3%B3n.svg?style=for-the-badge&label=Visitors&color=d1d1d1&labelColor=fe7d37&unique=true)](https://hits.sh/github.com/Arquisoft/wichat_es1b/wiki/OpenAi-Documentaci%C3%B3n/)
 
 ## Introducción :zap:
 
