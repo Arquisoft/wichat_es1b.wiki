@@ -22,7 +22,7 @@ curl https://empathyai.prod.empathy.co/v1/chat/completions \
  
     📍El valor predeterminado es falso. Cuando se establece en verdadero, permite que la API devuelva 
       resultados parciales a medida que se generan, en lugar de esperar a que finalice la 
-      completitud completa. ⚠️ Este paremetro no es obligatorio por defecto es false.
+      completitud completa. ⚠️ Este parámetro no es obligatorio por defecto es false.
     "stream": true, 
 
     📍Array de objetos JSON que definen roles y contenido.
@@ -54,7 +54,7 @@ Tras realizar la petición POST se devolverá algo parecido a esto. En caso de q
 📨 El array de "choices" contiene las respuestas generadas. En este caso, hay un elemento:
 
 1. **finish_reason**  
-Indica por qué se detuvo la generación ("stop" significa que se completó normalmente).
+Indica por qué se detuvo la generación (⚠️ "stop" significa que se completó normalmente).
 
 2. **message**  
 Un objeto que contiene la respuesta generada: 
