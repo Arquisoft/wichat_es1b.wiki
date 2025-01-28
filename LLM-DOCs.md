@@ -20,8 +20,9 @@ curl https://empathyai.prod.empathy.co/v1/chat/completions \
     //AQUI PODREMOS ESCOGER LOS DOS MODELOS DISTINTOS QUE HAY (MISTRAL O QWEN)
     "model": "qwen/Qwen2.5-Coder-7B-Instruct",
  
-    //El valor predeterminado es falso. Cuando se establece en verdadero, permite que la API devuelva resultados parciales a medida que se generan, en 
-      lugar de esperar a que finalice la completitud completa.
+    //El valor predeterminado es falso. Cuando se establece en verdadero, permite que la API devuelva 
+      resultados parciales a medida que se generan, en lugar de esperar a que finalice la 
+      completitud completa.
     "stream": true, 
 
     //Array de objetos JSON que definen roles y contenido.
