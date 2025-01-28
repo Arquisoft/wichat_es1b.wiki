@@ -17,15 +17,15 @@ curl https://empathyai.prod.empathy.co/v1/chat/completions \
   -H "Authorization: Bearer YOUR_API_KEY" \    //Token Bearer para autenticación.
   -H "Content-Type: application/json" \        //Debe ser application/json.
   -d '{
-    :round_pushpin: AQUI PODREMOS ESCOGER LOS DOS MODELOS DISTINTOS QUE HAY (MISTRAL O QWEN)
+    📍Aqui podremos seleccionar de entre los dos modelos cual usar.
     "model": "qwen/Qwen2.5-Coder-7B-Instruct",
  
-    :round_pushpin: El valor predeterminado es falso. Cuando se establece en verdadero, permite que la API devuelva 
+    📍El valor predeterminado es falso. Cuando se establece en verdadero, permite que la API devuelva 
       resultados parciales a medida que se generan, en lugar de esperar a que finalice la 
-      completitud completa. ⚠️ Este paremetro no es obligatorio por defecto es false
+      completitud completa. ⚠️ Este paremetro no es obligatorio por defecto es false.
     "stream": true, 
 
-    :round_pushpin: Array de objetos JSON que definen roles y contenido.
+    📍Array de objetos JSON que definen roles y contenido.
     "messages": [
       {"role": "system", "content": "You are a helpful assistant."},
       {"role": "user", "content": "Explain how to implement a binary search in Java."}
@@ -37,9 +37,9 @@ curl https://empathyai.prod.empathy.co/v1/chat/completions \
 Tras realizar la petición POST se devolverá algo parecido a esto. En caso de que la respuesta del LLM tarde demasiado Empathy nos recomienda establecer el parámetro stream a true.
 ```
 {
-   "id":"f3135ec1", :round_pushpin: Un identificador único para esta respuesta específica de la API.
-   "created":1735890548, :round_pushpin: Un timestamp de Unix que indica cuándo se generó la respuesta.
-   "model":"qwen/Qwen2.5-Coder-7B-Instruct", :round_pushpin: El nombre del modelo de IA utilizado para generar la respuesta.
+   "id":"f3135ec1", 📍 Un identificador único para esta respuesta específica de la API.
+   "created":1735890548, 📍 Un timestamp de Unix que indica cuándo se generó la respuesta.
+   "model":"qwen/Qwen2.5-Coder-7B-Instruct", 📍 El nombre del modelo de IA utilizado para generar la respuesta.
    "choices":[
       {
          "finish_reason":"stop",
@@ -51,7 +51,7 @@ Tras realizar la petición POST se devolverá algo parecido a esto. En caso de q
    ]
 }
 ```
-El array de "choices" contiene las respuestas generadas. En este caso, hay un elemento:
+📨 El array de "choices" contiene las respuestas generadas. En este caso, hay un elemento:
 
 1. **finish_reason**  
 Indica por qué se detuvo la generación ("stop" significa que se completó normalmente).
