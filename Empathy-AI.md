@@ -22,8 +22,8 @@ curl https://empathyai.prod.empathy.co/v1/chat/completions \
  
     //El valor predeterminado es falso. Cuando se establece en verdadero, permite que la API devuelva 
       resultados parciales a medida que se generan, en lugar de esperar a que finalice la 
-      completitud completa.
-    "stream": true, ⚠️ Este paremetra no es obligatorio por defecto es false
+      completitud completa. ⚠️ Este paremetro no es obligatorio por defecto es false
+    "stream": true, 
 
     //Array de objetos JSON que definen roles y contenido.
     "messages": [
