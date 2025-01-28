@@ -57,8 +57,6 @@ El array de "choices" contiene las respuestas generadas. En este caso, hay un el
 Indica por qué se detuvo la generación ("stop" significa que se completó normalmente).
 
 2. **message**  
-Un objeto que contiene la respuesta generada:
-  * **content**  
-  El texto real de la respuesta.
-  * **role**  
-  El rol de la entidad que proporciona la respuesta ("assistant").
+Un objeto que contiene la respuesta generada: 
+     * **content**  El texto real de la respuesta. 
+     * **role**  El rol de la entidad que proporciona la respuesta ("assistant").
