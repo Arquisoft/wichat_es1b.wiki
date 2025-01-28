@@ -10,7 +10,7 @@ En nuestro caso como es una **aplicación** para un juego de **tipo QUIZ** deber
 ## Como comenzar 😕 
 Tendremos que obtener una clave key 🔑 de la api para poder usarla (En principio se otorgara durante el curso) y se enviara bajo un formulario POST.
 ***
-### 🕐  Para establecer la conexión
+### Para establecer la conexión 🕐 
 Tendremos que enviar una solicitud POST con un JSON payload containing de la siguiente forma
 ```
 curl https://empathyai.prod.empathy.co/v1/chat/completions \
