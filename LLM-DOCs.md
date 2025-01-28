@@ -1,0 +1,2 @@
+# API de Empathy AI
+Es un servicio que permitirá a los desarrolladores de los diferentes grupos participantes integrar modelos de lenguaje grande (LLMs) en sus aplicaciones. Utiliza el formato oficial del cliente de OpenAI.
