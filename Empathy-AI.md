@@ -1,16 +1,16 @@
-# API de Empathy AI
+# 🥇  API de Empathy AI
 Es un servicio que permitirá a los desarrolladores de los diferentes grupos participantes integrar modelos de lenguaje grande (LLMs) en sus aplicaciones. Utiliza el formato oficial del cliente de OpenAI. Si queremos mas información precisaremos de ir a [OpenAI client documentation.](https://platform.openai.com/docs/api-reference/introduction)
 
-## Dos modelos de LLM
+## 2️⃣ Dos modelos de LLM
 ‍[Mistral-7B-Instruct-v0.3](https://docs.api.nvidia.com/nim/reference/mistralai-mistral-7b-instruct-v03#:~:text=Description%3A-,Mistral%2D7B%2DInstruct%2Dv0.,of%20publicly%20available%20conversation%20datasets.): Modelo de propósito general para diversas tareas.  
 [Qwen2.5-Coder-7B-Instruct](https://dataloop.ai/library/model/qwen_qwen25-coder-7b-instruct/#:~:text=The%20Qwen2.,handle%20complex%20tasks%20with%20ease.): Especializado en programación e instrucciones técnicas.  
 
 En nuestro caso como es una **aplicación** para un juego de **tipo QUIZ** deberíamos usar el modelo de Mistral. Ya que se basara en un propósito general y no en programación ni instrucciones técnicas.
 
-## Como comenzar  
-Tendremos que obtener una clave key de la api para poder usarla (En principio se otorgara durante el curso) y se enviara bajo un formulario POST.
+## Como comenzar 😕 
+Tendremos que obtener una clave key 🔑 de la api para poder usarla (En principio se otorgara durante el curso) y se enviara bajo un formulario POST.
 ***
-### Para establecer la conexión
+### 🕐  Para establecer la conexión
 Tendremos que enviar una solicitud POST con un JSON payload containing de la siguiente forma
 ```
 curl https://empathyai.prod.empathy.co/v1/chat/completions \
@@ -33,7 +33,7 @@ curl https://empathyai.prod.empathy.co/v1/chat/completions \
   }'
 ```
 ***
-### Respuesta
+### Respuesta 👨🏻‍💻 
 Tras realizar la petición POST se devolverá algo parecido a esto. En caso de que la respuesta del LLM tarde demasiado Empathy nos recomienda establecer el parámetro stream a true.
 ```
 {
