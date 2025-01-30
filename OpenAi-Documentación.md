@@ -8,7 +8,7 @@ Diferentes modelos de IAs usan una API muy similar a la de [OpenAi](https://plat
 
 ## Uso simple :herb:
 
-Como bien se comentan en es artículo de esta wiki [API de Empathy AI](https://github.com/Arquisoft/wichat_es1b/wiki/Empathy-AI#api-de-empathy-ai) y en base a la documentación de [OpenAi](https://platform.openai.com/docs/guides/realtime-websocket) de como realizar una consulta. Me gustaría destacar un ejemplo de consulta en Node.js.
+Como bien se comenta en el artículo de esta misma wiki [API de Empathy AI](https://github.com/Arquisoft/wichat_es1b/wiki/Empathy-AI#api-de-empathy-ai), y en base a la documentación de [OpenAi](https://platform.openai.com/docs/guides/realtime-websocket), veremos ahora cómo realizar una consulta, básandonos en este ejemplo de consulta en Node.js.
 
 ```
 import OpenAI from "openai";
@@ -62,7 +62,7 @@ async function obtenerRespuesta(prompt) {
     const datos = await respuesta.json();
     return datos.choices[0].message.content; // Devuelve la respuesta generada
   } catch (error) {
-    console.error("Error al obtener respuesta:", error);
+    console.error("Error al obtener respuesta: ", error);
     return "Hubo un problema con el chatbot.";
   }
 }
@@ -73,7 +73,7 @@ obtenerRespuesta("¿Qué opinas sobre la inteligencia artificial?").then(respues
 });
 ```
 
-Pero lo que más quiero destacar del código anterior es como limitar la respuesta y esto se basa en el siguiente fragmento
+Pero lo que más nos gustaría destacar del código anterior es cómo limitar la respuesta, y esto se basa en el siguiente fragmento
 ```
 { role: "system", content: "Responde solo en frases cortas sobre tecnología." },
 ```
@@ -84,7 +84,7 @@ Donde se podría poner algo parecido a esto (y en nuestro caso):
   "content": "Eres un chatbot para un juego de preguntas y respuestas. Responde con un 'Sí', 'No' o 'No sé' únicamente cuando el usuario te pregunte si algo es correcto. Si no es una pregunta del juego, responde 'No puedo responder eso.'" 
 }
 ```
-o
+o bien:
 ```
 { 
   "role": "system", 
