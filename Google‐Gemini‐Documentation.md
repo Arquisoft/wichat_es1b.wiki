@@ -18,7 +18,11 @@ En WIChat se puede usar la API de Gemini para generar pistas sobre las preguntas
 3. Generar una clave de API y guardarla de manera segura.
 
 ### 2️⃣ Instalación de dependencias
-Para interactuar con la API en Node.js, instalas la librería oficial de Google:
+Para interactuar con la API en Node.js, instalar la librería oficial de Google:
 ```bash
 npm install @google-cloud/gemini
-
+```
+O usar requests en Python si se prefiere:
+```bash
+pip install google-geenrativeai
+```
