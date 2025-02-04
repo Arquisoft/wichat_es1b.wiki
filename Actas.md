@@ -19,5 +19,31 @@
 
 - Verificar los diferentes modelos LLM e investigar como se podrían implementar
 
+***
+
+# Acta 2
+
+:clock1130: Febrero 4, 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Pablo Urones Clavera
+- Marcelo Díez Domínguez
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+
+## :ok_hand: Decisiones
+
+- Repartimos en issues la creación de la documentación.
+
+## :construction: Reparto
+
+- Guillermo Villacorta Moro -> [Sección 8: Conceptos transversales](https://github.com/Arquisoft/wichat_es1b/issues/8) y [Sección 3: Contexto y alcance](https://github.com/Arquisoft/wichat_es1b/issues/3)
+- Bruno Isla Sierra -> [Sección 2: Restricciones de arquitectura](https://github.com/Arquisoft/wichat_es1b/issues/2) y [Sección 9: Decisiones de arquitectura](https://github.com/Arquisoft/wichat_es1b/issues/9)
+- Jorge Blanco Sánchez -> [Sección 6: Vista de ejecución](https://github.com/Arquisoft/wichat_es1b/issues/6) y [Sección 7: Vista de despliegue](https://github.com/Arquisoft/wichat_es1b/issues/7)
+- Pablo Urones Clavera -> [Sección 4: Estrategia de solución](https://github.com/Arquisoft/wichat_es1b/issues/4) y [Sección 10: Requisitos de calidad](https://github.com/Arquisoft/wichat_es1b/issues/10)
+- Marcelo Díez Domínguez -> [Sección 1: Introducción y metas](https://github.com/Arquisoft/wichat_es1b/issues/1) y [Sección 5: Vista bloques de construcción](https://github.com/Arquisoft/wichat_es1b/issues/5)
+- Todos -> [Sección 12: Glosario](https://github.com/Arquisoft/wichat_es1b/issues/12)
+
 
 
