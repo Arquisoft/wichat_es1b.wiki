@@ -38,7 +38,7 @@
 
 ## :construction: Reparto
 
-- Guillermo Villacorta Moro -> [Sección 8: Conceptos transversales](https://github.com/Arquisoft/wichat_es1b/issues/8) y [Sección 3: Contexto y alcance](https://github.com/Arquisoft/wichat_es1b/issues/3)
+- Guillermo Villacorta Moro -> [Sección 3: Contexto y alcance](https://github.com/Arquisoft/wichat_es1b/issues/3) y [Sección 8: Conceptos transversales](https://github.com/Arquisoft/wichat_es1b/issues/8)
 - Bruno Isla Sierra -> [Sección 2: Restricciones de arquitectura](https://github.com/Arquisoft/wichat_es1b/issues/2) y [Sección 9: Decisiones de arquitectura](https://github.com/Arquisoft/wichat_es1b/issues/9)
 - Jorge Blanco Sánchez -> [Sección 6: Vista de ejecución](https://github.com/Arquisoft/wichat_es1b/issues/6) y [Sección 7: Vista de despliegue](https://github.com/Arquisoft/wichat_es1b/issues/7)
 - Pablo Urones Clavera -> [Sección 4: Estrategia de solución](https://github.com/Arquisoft/wichat_es1b/issues/4) y [Sección 10: Requisitos de calidad](https://github.com/Arquisoft/wichat_es1b/issues/10)
