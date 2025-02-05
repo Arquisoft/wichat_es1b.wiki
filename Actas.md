@@ -35,6 +35,7 @@
 ## :ok_hand: Decisiones
 
 - Repartimos en issues la creación de la documentación.
+- El proyecto se desarrollará desde cero (la plantilla dada), pero tomando referencias o fragmentos de código de los proyectos del año anterior.
 
 ## :construction: Reparto
 
