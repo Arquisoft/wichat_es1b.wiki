@@ -47,4 +47,27 @@
 - Todos -> [Sección 12: Glosario](https://github.com/Arquisoft/wichat_es1b/issues/12)
 
 
+***
+
+# Acta 3
+
+:clock1130: Febrero 11, 2025
+
+## :office: Participantes
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+- Jorge Blanco Sánchez
+- Marcelo Díez Domínguez
+
+
+## :ok_hand: Decisiones
+
+- El recibidor de la clave API privada es Bruno.
+- Se decide que la base de datos, de tipo mongo-db, se accederá a través de Docker, y no instalándola en cada ordenador.
+
+## :construction: Reparto
+
+- A lo largo de la semana, revisar la documentación para la entrega, y crear el archivo de deployment de docker.
+- Decidir la máquina virtual en la que desplegar la aplicación en la nube.
+
 
