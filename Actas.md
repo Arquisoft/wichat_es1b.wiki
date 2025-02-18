@@ -71,3 +71,39 @@
 - Decidir la máquina virtual en la que desplegar la aplicación en la nube.
 
 
+***
+
+# Acta 4
+
+:clock1130: Febrero 18, 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Guillermo Villacorta Moro
+- Bruno Isla Sierra
+- Pablo Urones Clavera
+- Marcelo Díez Domínguez
+
+
+## :ok_hand: Decisiones
+
+- Cada microservicio se desarrollará en carpetas separadas, siguiendo el modelo planteado en el repositorio.
+- Mejorar la documentación según lo comentado por Jose Emilio Labra Gayo:
+  - Personalizar la página: Añadir logotipo
+  - Añadir ChattySW a los stakeholders
+  - Mejorar escenarios de calidad (Revisar teoría de la asignatura)
+  - Añadir LLM API a los apartados necesarios
+  - Cambiar las Decisiones Arquitectónicas: Deben reflejar las decisiones del GitHub
+    - Añadir apartado de decisiones en Wiki del repositorio
+  - Revisar Restricciones:
+    - Sobra restricción de React y Node.js
+    - Sobra restricción de Bases de datos (MongoDB)
+    - Falta restricción sobre LLM API
+  - Revisar Deuda técnica: se puede añadir que nos basamos en documentación del año pasado, pero que la información coincide con la práctica actual
+  - Cambiar las vistas de bloques para añadir LLM API
+  - Revisar glosario: Sobran términos técnicos.
+- Usaremos el LLM de Empathy AI (Documentado en Wiki)
+
+## :construction: Reparto
+
+- Revisar los apartados de decisiones para mejorar lo comentado
