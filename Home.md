@@ -13,3 +13,7 @@ Como equipo, hemos realizado las siguientes decisiones hasta el momento:
 
 
 ## Agradecimientos
+
+- Escuela de Ingeniería Informática de Oviedo
+- Alejandro Cifrián
+- Empathy
