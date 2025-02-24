@@ -64,3 +64,6 @@ Cada pregunta está asociada a una sola categoría mediante una referencia.
 }
 ```
 # **JSON modelo**
+```json
+
+```
