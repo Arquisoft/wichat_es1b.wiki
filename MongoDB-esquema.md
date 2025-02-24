@@ -30,36 +30,10 @@ Un usuario puede responder múltiples preguntas (almacenadas como referencias en
 > Question → Category
 Cada pregunta está asociada a una sola categoría mediante una referencia.
 
-# Ejemplo de Documentos en MongoDB
-1. Ejemplo de Usuario (User)
-{
-    "_id": ObjectId("user123"),
-    "username": "johndoe",
-    "password": "hashedpassword123",
-    "createdAt": ISODate("2024-02-24T12:00:00Z"),
-    "answers": [ObjectId("question456"), ObjectId("question789")]
-}
-2. Ejemplo de Pregunta (Question)
-{
-    "_id": ObjectId("question456"),
-    "question": "¿Cuál es la capital de Francia?",
-    "CorrectAnswer": "París",
-    "time": 30.0,
-    "category": ObjectId("category001"),
-    "wrongAnswers": ["Madrid", "Berlín", "Roma"]
-}
-3. Ejemplo de Categoría (Category)
-{
-    "_id": ObjectId("category001"),
-    "name": "Geografía"
-}
+# Ejemplo de Documento en MongoDB
 
-<!-- Agregar Prism.js -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
-
-<!-- Mostrar el código JSON -->
-<pre><code class="language-json">
+## User
+```json
 {
     "_id": "ObjectId('user123')",
     "username": "johndoe",
@@ -67,6 +41,23 @@ Cada pregunta está asociada a una sola categoría mediante una referencia.
     "createdAt": "ISODate('2024-02-24T12:00:00Z')",
     "answers": ["ObjectId('question456')", "ObjectId('question789')"]
 }
-</code></pre>
+
+## Question
+```json
+{
+    "_id": "ObjectId('question456')",
+    "question": "¿Cuál es la capital de Francia?",
+    "CorrectAnswer": "París",
+    "time": 30.0,
+    "category": "ObjectId('category001')",
+    "wrongAnswers": ["Madrid", "Berlín", "Roma"]
+}
+
+## Categoria
+```json
+{
+    "_id": "ObjectId('category001')",
+    "name": "Geografía"
+}
 
 # JSON modelo
