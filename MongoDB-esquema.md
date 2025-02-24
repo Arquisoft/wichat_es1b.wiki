@@ -41,7 +41,7 @@ Cada pregunta está asociada a una sola categoría mediante una referencia.
     "createdAt": "ISODate('2024-02-24T12:00:00Z')",
     "answers": ["ObjectId('question456')", "ObjectId('question789')"]
 }
-
+```
 ## Question
 ```json
 {
@@ -52,12 +52,12 @@ Cada pregunta está asociada a una sola categoría mediante una referencia.
     "category": "ObjectId('category001')",
     "wrongAnswers": ["Madrid", "Berlín", "Roma"]
 }
-
+```
 ## Categoria
 ```json
 {
     "_id": "ObjectId('category001')",
     "name": "Geografía"
 }
-
+```
 # JSON modelo
