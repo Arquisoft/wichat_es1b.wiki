@@ -8,6 +8,7 @@ Los usuarios están representados en la colección User y contienen la siguiente
 * password (String): Contraseña almacenada (idealmente con hash para mayor seguridad).
 * createdAt (Date): Fecha de creación del usuario, con un valor por defecto de Date.now.
 * answers (Array of Questions): Un array que almacena las respuestas dadas por el usuario. Aquí se pueden almacenar referencias a documentos de la colección Question.  
+  
 🔹 Relación: Un usuario puede haber respondido múltiples preguntas, por lo que se usa un array de referencias a la colección Question.
 
 ##  Question (Preguntas)
@@ -17,11 +18,13 @@ La colección Question almacena las preguntas junto con sus respuestas correctas
 * time (Float): Tiempo límite en segundos para responder la pregunta.
 * category (Category, requerido): Referencia a la categoría a la que pertenece la pregunta.
 * wrongAnswers (Array of Strings): Lista de respuestas incorrectas como strings.  
+  
 🔹 Relación: Cada pregunta pertenece a una sola categoría, lo que se representa con una referencia a Category.
 
 ## Category (Categorías)
 La colección Category define las categorías de las preguntas:
 * name (String): Nombre de la categoría.  
+  
 🔹 Relación: Una categoría puede tener múltiples preguntas, pero cada pregunta pertenece a una sola categoría.
 
 ## Resumen de Relaciones
