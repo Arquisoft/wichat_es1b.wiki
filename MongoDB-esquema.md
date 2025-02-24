@@ -28,9 +28,9 @@ La colección Category define las categorías de las preguntas:
 🔹 Relación: Una categoría puede tener múltiples preguntas, pero cada pregunta pertenece a una sola categoría.
 
 ## Resumen de Relaciones
-> User → Question
+* User → Question
 Un usuario puede responder múltiples preguntas (almacenadas como referencias en un array en el campo answers).
-> Question → Category
+* Question → Category
 Cada pregunta está asociada a una sola categoría mediante una referencia.
 
 # Ejemplo de Documento en MongoDB
