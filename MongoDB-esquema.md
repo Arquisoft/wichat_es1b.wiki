@@ -1,5 +1,7 @@
 # **Diagrama modelo de datos**
 
+![image](https://github.com/user-attachments/assets/43d726e7-888e-45f4-9c07-c559823e3a48)
+
 
 # **Explicación modelo de datos**
 ## **User (Usuarios)**
@@ -65,5 +67,51 @@ Cada pregunta está asociada a una sola categoría mediante una referencia.
 ```
 # **JSON modelo**
 ```json
-
+{
+    "User": {
+        "username": {
+            "type": "String"
+        },
+        "password": {
+            "type": "String"
+        },
+        "createdAt": {
+            "type": 2,
+            "default": "Date.now"
+        },
+        "answers": {
+            "type": "Array of Questions"
+        }
+    },
+    "Question": {
+        "question": {
+            "type": "String",
+            "required": true
+        },
+        "CorrectAnswer": {
+            "type": "String",
+            "required": true
+        },
+        "time": {
+            "type": "float"
+        },
+        "category": {
+            "type": "Category",
+            "required": true
+        },
+        "wrongAnswers": {
+            "type": "Array of Strings"
+        }
+    },
+    "Category":{
+        "name":{
+            "type":"String"
+        }
+    }
+}
 ```
+---
+#### Autores
+
+* [Guillermo Villacorta Moro](https://github.com/guitlleVM)
+* [Jorge Blanco Sánchez](https://github.com/Jorge-Bs)
