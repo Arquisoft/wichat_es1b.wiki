@@ -126,7 +126,7 @@
 
 ## :ok_hand: Decisiones
 - Cada servicio tendrá su propia base de datos según el modelo.
-- El modelo de datos seguirá el diagrama mostrado en la sección [Wiki](https://github.com/Arquisoft/wichat_es1b/wiki/MongoDB-esquema)
+- El modelo de datos seguirá el diagrama mostrado en la sección [MongoDB esquema](https://github.com/Arquisoft/wichat_es1b/wiki/MongoDB-esquema) de [Wiki](https://github.com/Arquisoft/wichat_es1b/wiki)
 - Se crearán los siguientes servicios:
   - Creación de preguntas
   - Historial de preguntas 
@@ -135,5 +135,5 @@
 
 
 ## :construction: Reparto
-- Guille y Jorge se centrarán en el desarrollo del servicio LLM [LLM](https://github.com/Arquisoft/wichat_es1b/issues/29)
-- Pablo y Bruno se encargarán del servicio de generación de preguntas [Generación de preguntas](https://github.com/Arquisoft/wichat_es1b/issues/30)
+- Guille y Jorge se centrarán en el desarrollo del [servicio LLM](https://github.com/Arquisoft/wichat_es1b/issues/29)
+- Pablo y Bruno se encargarán del servicio de [generación de preguntas](https://github.com/Arquisoft/wichat_es1b/issues/30)
