@@ -109,3 +109,32 @@
 ## :construction: Reparto
 
 - Revisar los apartados de decisiones para mejorar lo comentado.
+
+***
+
+# Acta 4
+
+:clock1130: Febrero 25, 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Guillermo Villacorta Moro
+- Bruno Isla Sierra
+- Pablo Urones Clavera
+- Marcelo Díez Domínguez
+
+
+## :ok_hand: Decisiones
+- Cada servicio tendrá su propia base de datos según el modelo.
+- El modelo de datos seguirá el diagrama mostrado en la sección [Wiki](https://github.com/Arquisoft/wichat_es1b/wiki/MongoDB-esquema)
+- Se crearán los siguientes servicios:
+  - Creación de preguntas
+  - Historial de preguntas 
+  - Historial de partidas del usuario
+
+
+
+## :construction: Reparto
+- Guille y Jorge se centrarán en el desarrollo del LLM
+- Pablo y Bruno se encargarán del servicio de generación de preguntas
+- 
