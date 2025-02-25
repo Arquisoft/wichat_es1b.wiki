@@ -112,7 +112,7 @@
 
 ***
 
-# Acta 4
+# Acta 5
 
 :clock1130: Febrero 25, 2025
 
@@ -135,6 +135,6 @@
 
 
 ## :construction: Reparto
-- Guille y Jorge se centrarán en el desarrollo del LLM
-- Pablo y Bruno se encargarán del servicio de generación de preguntas
+- Guille y Jorge se centrarán en el desarrollo del servicio LLM [LLM](https://github.com/Arquisoft/wichat_es1b/issues/29)
+- Pablo y Bruno se encargarán del servicio de generación de preguntas [Generación de preguntas](https://github.com/Arquisoft/wichat_es1b/issues/30)
 - 
