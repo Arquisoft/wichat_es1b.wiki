@@ -1,5 +1,12 @@
 ¡Sé bienvenido a la wiki de la app Wichat, desarrollada por el equipo es1b! 🐉
 
+El equipo de desarrollo está formado por:
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+- Jorge Blanco Sánchez
+- Marcelo Díez Domínguez
+- Pablo Urones Clavera
+
 ## Decisiones tomadas 👷‍♂️
 
 Como equipo, hemos realizado las siguientes decisiones hasta el momento:
