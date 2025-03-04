@@ -142,7 +142,7 @@
 
 # Acta 6
 
-:clock1130: 
+:clock1130: Marzo 4, 2025
 
 ## :office: Participantes
 - Jorge Blanco Sánchez
