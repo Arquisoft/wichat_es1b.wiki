@@ -137,3 +137,25 @@
 ## :construction: Reparto
 - Guille y Jorge se centrarán en el desarrollo del [servicio LLM](https://github.com/Arquisoft/wichat_es1b/issues/29)
 - Pablo y Bruno se encargarán del servicio de [generación de preguntas](https://github.com/Arquisoft/wichat_es1b/issues/30)
+
+***
+
+# Acta 6
+
+:clock1130: 
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Guillermo Villacorta Moro
+- Bruno Isla Sierra
+- Pablo Urones Clavera
+- Marcelo Díez Domínguez
+
+
+## :ok_hand: Decisiones
+
+ - Bruno y Pablo,  crearan el microservicio de consulta de preguntas
+ - Marcelo, realiza la GUI de la aplicación
+ - Guillermo y Jorge, terminarán la GUI del LLM 
+
+
