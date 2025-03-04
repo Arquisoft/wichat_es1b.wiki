@@ -154,8 +154,8 @@
 
 ## :ok_hand: Decisiones
 
- - Bruno y Pablo,  crearan el microservicio de consulta de preguntas
- - Marcelo, realiza la GUI de la aplicación
- - Guillermo y Jorge, terminarán la GUI del LLM 
+ - Bruno y Pablo,  crearán el microservicio de consulta de histórico de preguntas, y terminarán el servicio de generación de preguntas.
+ - Marcelo, realizará la GUI básica de la aplicación.
+ - Guillermo y Jorge, terminarán la GUI de la implementación del LLM.
 
 
