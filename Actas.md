@@ -158,4 +158,24 @@
  - Marcelo, realizará la GUI básica de la aplicación.
  - Guillermo y Jorge, terminarán la GUI de la implementación del LLM.
 
+***
 
+# Acta 7
+
+:clock1130: 11 de marzo de 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Guillermo Villacorta Moro
+- Bruno Isla Sierra
+- Pablo Urones Clavera
+- Marcelo Díez Domínguez
+
+En esta sesión, después de haber revisado nuestro projecto y ver que la dinámica del equipo era positiva, nos hemos sentado a plantear qué le falta a nuestro proyecto, y qué queremos implementar y mejorar para el siguiente entregable, así como a largo plazo.
+
+Se crean múltiples issues con todo lo hablado a implementar y mejorar.
+
+## :ok_hand: Decisiones
+
+ - Bruno y Pablo crearán un servicio para guardar las preguntas respondidas en un game, y como mínimo se planteará un servicio para calcular y llegar a mostrar estadísticas de un jugador.
+ - Jorge seguirá mejorando y ajustando los parámetros del LLM y de la GUI del chatbot.
