@@ -166,7 +166,6 @@
 
 ## :office: Participantes
 - Jorge Blanco Sánchez
-- Guillermo Villacorta Moro
 - Bruno Isla Sierra
 - Pablo Urones Clavera
 - Marcelo Díez Domínguez
