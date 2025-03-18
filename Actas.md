@@ -178,3 +178,19 @@ Se crean múltiples issues con todo lo hablado a implementar y mejorar.
 
  - Bruno y Pablo crearán un servicio para guardar las preguntas respondidas en un game, y como mínimo se planteará un servicio para calcular y llegar a mostrar estadísticas de un jugador.
  - Jorge seguirá mejorando y ajustando los parámetros del LLM y de la GUI del chatbot.
+
+***
+
+# Acta 8
+
+:clock1130: 18 de marzo de 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+- Marcelo Díez Domínguez
+
+## :ok_hand: Decisiones
+
+- Se quiere proteger la rama develop y master para requerir pullrequest con al menos una revisión para pushear merges, para evitar accidentes.
