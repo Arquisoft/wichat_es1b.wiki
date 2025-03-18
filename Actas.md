@@ -191,6 +191,13 @@ Se crean múltiples issues con todo lo hablado a implementar y mejorar.
 - Guillermo Villacorta Moro
 - Marcelo Díez Domínguez
 
+Se consulta y revisa las razones por las que las peticiones a la LLM de Empathy han dejado de funcionar, siendo la principal sospecha que nuestra clave ha 
+sido baneada, o que su servicio está caído.
+Se planifica la realización de tests de 'historias de usuario' para antes del próximo entregable.
+
 ## :ok_hand: Decisiones
 
-- Se quiere proteger la rama develop y master para requerir pullrequest con al menos una revisión para pushear merges, para evitar accidentes.
+- Se decide proteger la rama develop y master para requerir pull requests con al menos una revisión para pushear merges, de tal forma que se eviten accidentes.
+- Se seguirá trabajando en los distintos apartados que estaban siendo desarrollados por cada uno. Jorge seguirá
+
+
