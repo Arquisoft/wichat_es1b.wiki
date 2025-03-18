@@ -198,6 +198,4 @@ Se planifica la realización de tests de 'historias de usuario' para antes del p
 ## :ok_hand: Decisiones
 
 - Se decide proteger la rama develop y master para requerir pull requests con al menos una revisión para pushear merges, de tal forma que se eviten accidentes.
-- Se seguirá trabajando en los distintos apartados que estaban siendo desarrollados por cada uno. Jorge seguirá
-
-- Guillermo mejorará la ui.
+- Se seguirá trabajando en los distintos apartados que estaban siendo desarrollados por cada uno. Jorge continuará con las optimizaciones del LLM, Bruno con las categorías de preguntas y en su caso estadísticas de usuario, y Guillermo mirará la interfaz visual para aplicar mejoras.
