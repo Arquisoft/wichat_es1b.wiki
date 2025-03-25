@@ -222,5 +222,5 @@ Esta semana se ha realizado estas tareas:
 ## :ok_hand: Decisiones
 
 - Acabar las historias de usuario para el próximo entregable.
-- Mejorar los test generales de toda la aplicación.
+- Mejorar los test generales de toda la aplicación. Sobre todo de Game y AnimatedCharacter, ya que son las únicas <80% de cobertura.
 
