@@ -212,11 +212,12 @@ Se planifica la realización de tests de 'historias de usuario' para antes del p
 - Marcelo Díez Domínguez
 - Pablo Urones Clavera
 
-Se ha añadido la funcionalidad de estadísticas de los usuarios.
-Se ha añadido la función de jugar en diferentes categorías.
-Se ha cambiado el diseño de Home.
-Se ha mejorado la generación de preguntas para que sea más dinámico y con más variedad de preguntas.
-Se han mejorado los test para subir la cobertura.
+Esta semana se ha realizado estas tareas:
+* Se ha añadido la funcionalidad de estadísticas de los usuarios.
+* Se ha añadido la función de jugar en diferentes categorías.
+* Se ha cambiado el diseño de Home.
+* Se ha mejorado la generación de preguntas para que sea más dinámico y con más variedad de preguntas.
+* Se han mejorado los test para subir la cobertura.
 
 ## :ok_hand: Decisiones
 
