@@ -18,6 +18,9 @@ Como equipo, hemos realizado las siguientes decisiones hasta el momento:
 - Estructura - microservicios: [Acta 4](https://github.com/Arquisoft/wichat_es1b/wiki/Actas#acta-4)
 - LLM utilizada - Empathy: [Acta 4](https://github.com/Arquisoft/wichat_es1b/wiki/Actas#acta-4)
 
+## API
+
+:link: [API Documentation](http://40.113.105.107:8015/api-doc/)
 
 ## Agradecimientos
 
