@@ -224,3 +224,23 @@ Esta semana se ha realizado estas tareas:
 - Acabar las historias de usuario para el próximo entregable.
 - Mejorar los test generales de toda la aplicación. Sobre todo de Game y AnimatedCharacter, ya que son las únicas <80% de cobertura.
 
+
+# Acta 10
+
+:clock1130: 1 de abril de 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+- Marcelo Díez Domínguez
+- Pablo Urones Clavera
+
+En esta sesión se revisa el tercer entregable de la aplicación, siendo esta favorable. Se recomienda mejorar la documentación.
+
+## :ok_hand: Decisiones
+
+- ...
+
+
+
