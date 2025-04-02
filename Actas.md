@@ -237,10 +237,14 @@ Esta semana se ha realizado estas tareas:
 - Pablo Urones Clavera
 
 En esta sesión se revisa el tercer entregable de la aplicación, siendo esta favorable. Se recomienda mejorar la documentación.
+Se decide eliminar al componente Marcelo por parte de interés y esfuerzo en el trabajo.
 
 ## :ok_hand: Decisiones
-
-- ...
+En las próximas semanas, se hará como mínimo el siguiente reparto:
+- Pablo: pruebas de carga con Gatling.
+- Bruno: sistema de distintas dificultades para el juego, cambiando tiempo y número de preguntas.
+- Jorge: Volver a hacer desde cero los tests e2e, y dejarlos bien hechos.
+- Guillermo: reforma de la interfaz gráfica del 'in-game'.
 
 
 
