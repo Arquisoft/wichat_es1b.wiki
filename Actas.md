@@ -236,8 +236,8 @@ Esta semana se ha realizado estas tareas:
 - Marcelo Díez Domínguez
 - Pablo Urones Clavera
 
-En esta sesión se revisa el tercer entregable de la aplicación, siendo esta favorable. Se recomienda mejorar la documentación.
-Se decide eliminar al componente Marcelo por parte de interés y esfuerzo en el trabajo.
+En esta sesión se revisa el tercer entregable de la aplicación, siendo las impresiones favorables, aunque se recomienda mejorar la documentación.
+Se decide eliminar al componente Marcelo por falta de interés y esfuerzo en el trabajo.
 
 ## :ok_hand: Decisiones
 En las próximas semanas, se hará como mínimo el siguiente reparto:
