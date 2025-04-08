@@ -247,4 +247,21 @@ En las próximas semanas, se hará como mínimo el siguiente reparto:
 - Guillermo: reforma de la interfaz gráfica del 'in-game'.
 
 
+# Acta 11
+
+:clock1130: 8 de abril de 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+- Pablo Urones Clavera
+
+Se nos explican varias tecnologías para perfilar y analizar las métricas de nuestra aplicación, las cuales se deberán utilizar y personalizar.
+Ya se hizo todo el trabajo planificado la última semana en solo una semana, así que se planean tareas nuevas.
+
+## :ok_hand: Decisiones
+ - En las próximas semanas, se configurará el Graphana para que tenga un aspecto personalizado.
+ - Se cambia el tamaño de RAM de la máquina virtual de Azure a 2 GB, para intentar evitar que se caiga continuamente.
+
 
