@@ -263,5 +263,6 @@ Ya se hizo todo el trabajo planificado la última semana en solo una semana, as�
 ## :ok_hand: Decisiones
  - En las próximas semanas, se configurará el Graphana para que tenga un aspecto personalizado.
  - Se cambia el tamaño de RAM de la máquina virtual de Azure a 2 GB, para intentar evitar que se caiga continuamente.
+ - Se realizarán las pruebas de estrés de la aplicación.
 
 
