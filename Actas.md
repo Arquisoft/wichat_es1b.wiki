@@ -266,3 +266,22 @@ Ya se hizo todo el trabajo planificado la última semana en solo una semana, as�
  - Se realizarán las pruebas de estrés de la aplicación.
 
 
+# Acta 12
+
+:clock1130: 22 de abril de 2025
+
+## :office: Participantes
+- Jorge Blanco Sánchez
+- Bruno Isla Sierra
+- Guillermo Villacorta Moro
+- Pablo Urones Clavera
+
+Se nos revisa el estado actual del proyecto y se nos da algún consejo, aunque en general no queda mucho más que cambiar.
+
+## :ok_hand: Decisiones
+ - Se decide intentar implementar durante estos días la funcionalidad de partidas multijugador (uno contra uno, dos jugadores reales), utilizando web sockets.
+ - Una vez implementado lo anterior nos centraremos en cubrir coverage y limpiar el proyecto en general para dejarlo presentable.
+ - Bruno configurará el Graphana y el Prometeus para tenerlo personalizado.
+ - Guillermo y Jorge se pondrán con las funcionalidades PVP.
+ - Pablo empezará a cubrir coverage con tests.
+
