@@ -16,6 +16,8 @@ Como equipo, hemos realizado las siguientes decisiones hasta el momento:
 - Base de datos gestionada por Mongo-DB: [Acta 3](https://github.com/Arquisoft/wichat_es1b/wiki/Actas#acta-3)
 - Estructura - microservicios: [Acta 4](https://github.com/Arquisoft/wichat_es1b/wiki/Actas#acta-4)
 - LLM utilizada - Empathy: [Acta 4](https://github.com/Arquisoft/wichat_es1b/wiki/Actas#acta-4)
+- Proveedor de la VM: Microsoft Azure Web Services
+- Decidimos elaborar múltiples funcionalidades optativas, como la introducción de dificultades o un modo multijugador con web sockets.
 
 ## API
 
